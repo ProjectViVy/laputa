@@ -1,6 +1,8 @@
 # Laputa · Garden
 
-Python implementation of role-scoped, plain-text persona evolution for Hermes.
+The implemented profile is role-scoped, plain-text persona evolution for Hermes.
+
+**External Laputa v1 is a separate planned profile:** a WebUI for host-owned persona sync and a managed Garden shared-memory instance. See the [roadmap](TODOLIST.md) and [design](docs/external-v1/README.md). It does not replace this native implementation or inherit its acceptance.
 
 ## Current state
 

@@ -1,0 +1,102 @@
+{
+  "implementation_authorized": false,
+  "phase": "preparation_only",
+  "architecture_revision": "host-owned-persona-native-memory-managed-mentle-v1",
+  "constraints": {"persona_authority": "per_host", "persona_persistence_in_laputa": false, "native_memory_authority": "per_host", "managed_shared_memory": "mentle_mempalace_via_garden"},
+  "waves": [
+    [
+      "S00",
+      "S01"
+    ],
+    [
+      "S02",
+      "S03"
+    ],
+    [
+      "S04",
+      "S05"
+    ],
+    [
+      "S06",
+      "S07",
+      "S08"
+    ],
+    [
+      "S09"
+    ]
+  ],
+  "stories": {
+    "S00": {
+      "depends_on": [],
+      "implementation_authorized": false,
+      "state": "planned"
+    },
+    "S01": {
+      "depends_on": [],
+      "implementation_authorized": false,
+      "state": "planned"
+    },
+    "S02": {
+      "depends_on": [
+        "S01"
+      ],
+      "implementation_authorized": false,
+      "state": "planned"
+    },
+    "S03": {
+      "depends_on": [
+        "S00",
+        "S01"
+      ],
+      "implementation_authorized": false,
+      "state": "planned"
+    },
+    "S04": {
+      "depends_on": [
+        "S03"
+      ],
+      "implementation_authorized": false,
+      "state": "planned"
+    },
+    "S05": {
+      "depends_on": [
+        "S02",
+        "S03"
+      ],
+      "implementation_authorized": false,
+      "state": "planned"
+    },
+    "S06": {
+      "depends_on": [
+        "S05"
+      ],
+      "implementation_authorized": false,
+      "state": "planned"
+    },
+    "S07": {
+      "depends_on": [
+        "S05"
+      ],
+      "implementation_authorized": false,
+      "state": "planned"
+    },
+    "S08": {
+      "depends_on": [
+        "S02",
+        "S04",
+        "S05"
+      ],
+      "implementation_authorized": false,
+      "state": "planned"
+    },
+    "S09": {
+      "depends_on": [
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "implementation_authorized": false,
+      "state": "planned"
+    }
+  }
+}
